@@ -1,10 +1,11 @@
 {
   "name": "Ticketmaster PWA",
   "short_name": "Tickets",
-  "start_url": "/",
+  "start_url": "/Ticketcanttran/",
   "display": "standalone",
   "background_color": "#0E1012",
   "theme_color": "#0E1012",
   "icons": []
 }
+
 
